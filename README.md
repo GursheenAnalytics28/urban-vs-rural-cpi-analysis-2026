@@ -19,8 +19,7 @@ This case study compares year-on-year inflation in urban and rural India using i
 - Official cross-check: [MoSPI CPI Press Release, November 2026](https://www.mospi.gov.in/uploads/latestreleasesfiles/1797245162241-Press%20Release%20of%20CPI%20for%20November%202026.pdf)
 
 ## NotebookLM Link
-[View my NotebookLM notebook](https://notebook.google.com/notebook/b535c64e-4541-461d-baaf-f71dc0699998)
-
+https://notebook.google.com/notebook/b535c64e-4541-461d-baaf-f71dc0699998
 ## Tools Used
 Python (pandas, NumPy, Matplotlib, Seaborn), Google Colab, NotebookLM, Claude (AI assistance), GitHub
 
